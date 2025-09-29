@@ -1,0 +1,50 @@
+:root {
+  --main-color-lightGray: #f9f9f9;
+  --main-color-gray: rgb(122, 122, 122);
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 1200px;
+}
+
+.btnsCont {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+}
+
+.btn {
+  padding: 5px 10px;
+  color: var(--main-color-gray);
+  cursor: pointer;
+  border: 1px solid var(--main-color-gray);
+  background-color: var(--main-color-lightGray);
+
+  &:hover {
+    background-color: rgba(0, 0, 0, .1);
+  }
+}
+
+.active {
+  color: white;
+  background-color: var(--main-color-gray);
+}
+
+.cardsCont {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.img {
+  width: 100%;
+  height: auto;
+}
